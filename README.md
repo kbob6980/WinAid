@@ -4,8 +4,6 @@ A lightweight, menu-driven Windows maintenance and troubleshooting toolkit in a 
 
 WinAid puts common built-in Windows commands and a few PowerShell one-liners behind a simple text menu. There is nothing to install and there is no GUI overhead, so it stays usable even on a badly lagging PC.
 
-**Version:** 0.5.4
-
 ## Requirements
 
 - Windows 10 or 11
